@@ -1,0 +1,7 @@
+*.csv
+html folder/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+Instructor_Project_Guide.pdf
